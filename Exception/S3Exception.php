@@ -1,19 +1,18 @@
 <?php
 
-namespace Nzo\S3AwsBundle\Tests;
-
-/**
+/*
  * This file is part of the NzoS3AwsBundle package.
  *
- * (c) Ala Eddine Khefifi <alakhefifi@gmail.com>
+ * (c) Ala Eddine Khefifi <alakfpro@gmail.com>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
  */
 
-class NzoS3AwsTest extends \PHPUnit_Framework_TestCase
+declare(strict_types=1);
+
+namespace Nzo\S3AwsBundle\Exception;
+
+final class S3Exception extends \RuntimeException
 {
-    public function testDefault()
-    {
-    }
 }
