@@ -1,0 +1,11 @@
+<?php
+
+namespace Aws;
+
+/**
+ * @extends \ArrayAccess<array-key, mixed>
+ * @extends \IteratorAggregate<array-key, mixed>
+ */
+interface ResultInterface extends \ArrayAccess, \IteratorAggregate, \Countable
+{
+}
